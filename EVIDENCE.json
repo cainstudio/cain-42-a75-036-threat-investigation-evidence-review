@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-036",
+ "product": "Threat Investigation Evidence Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIBRARY",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-036, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "3c9354668b4974e68fa3d432a0374f6dd705e56c498b20a30997543cbdd58c1a",
+   "bytes": 11780
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "c31c2e98f62c26e9159250334b429c205c2b465e12ee37d574fba95d3da049a9",
+   "bytes": 755
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "bce00b8ec5edebfdab710a9706ec3ffc7e7acd4cb0531c49cbc680fcd5354f38",
+   "bytes": 1879
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "bcd5b7d274709cb8d2af8975d8251be5b5095acc66e492c059a509817c7a0396",
+   "bytes": 548
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "84a052c7341806a43edb5e8e35b8dad0887f61f6f3f9127a32897ba81c1ca0e1",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "067b3ffecdb14d5e1a85a0dfb4ba21713cde7042f94812a35d27cf6031007477",
+   "bytes": 931
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "2a032e360b01e7e332f9fdd937ea3a5c829998783cf371c88ad91a38df4399a1",
+   "bytes": 8054
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "16dec67687afb59cac2e2f220f00061f481f9acd75607224dc0ab81ed5283b2f",
+   "bytes": 10065
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
